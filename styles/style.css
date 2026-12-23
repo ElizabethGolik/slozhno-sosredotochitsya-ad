@@ -295,3 +295,28 @@
     grid-template-columns: repeat(3, 1fr);
   }
 }
+
+/* Размеры и выравнивание по макету. */
+.header__theme-menu-button { padding: 3px 13px; }
+.header__theme-menu-button:hover { opacity: 1; border-color: color-mix(in srgb, var(--decor-color) 40%, transparent); }
+.footer__title { text-shadow: 2px 2px 0 var(--accent-color); }
+.content__gallery { min-width: 0; }
+@media (width < 768px) {
+  .content__gallery img { height: auto; }
+}
+@media (width >= 768px) {
+  .header__rec { top: 20px; right: 48px; }
+  .header__title { margin-left: -20px; }
+  .content__section_reason, .content__section_advice {
+    grid-template-columns: 1fr 2.062fr;
+  }
+  .content__section_factors > .content__section-title { max-width: 236px; }
+}
+@media (width >= 1024px) {
+  .content__section_reason, .content__section_advice {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .content__section_reason > .content__section-body,
+  .content__section_advice > .content__section-body { grid-column: 2 / 4; }
+  .content__section_factors > .content__section-title { max-width: 315px; }
+}
